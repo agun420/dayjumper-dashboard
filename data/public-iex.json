@@ -1,5 +1,5 @@
 {
-  "alerts": 147,
+  "alerts": 154,
   "checks": [
     {
       "label": "IEX single-exchange labeling",
@@ -24,7 +24,7 @@
     {
       "label": "Minimum sample gate",
       "state": "pending",
-      "value": "66/20 sessions"
+      "value": "67/20 sessions"
     },
     {
       "label": "Interrupted capture 2026-09-30",
@@ -34,7 +34,7 @@
     {
       "label": "Integrity decisions (symbol observations)",
       "state": "pending",
-      "value": "PASS 0 / BLOCK 2561 / UNKNOWN 1317"
+      "value": "PASS 0 / BLOCK 577 / UNKNOWN 3324"
     },
     {
       "label": "Integrity veto before ARMED",
@@ -54,37 +54,37 @@
     {
       "label": "Cost/time shadow (10 bps per side)",
       "state": "pending",
-      "value": "PASS 0 / BLOCK 0 / UNKNOWN 0; execution unknown"
+      "value": "PASS 6 / BLOCK 1 / UNKNOWN 0; execution unknown"
     }
   ],
-  "completeObservedSequenceAlerts": 68,
+  "completeObservedSequenceAlerts": 73,
   "coverageCertified": false,
   "evidenceDiagnostics": {
     "availabilityLag": {
-      "maxMs": 60736.021,
-      "minMs": 60005.749,
-      "p50Ms": 60161.284,
-      "p95Ms": 60317.178,
-      "samples": 1246,
+      "maxMs": 60758.935,
+      "minMs": 60007.788,
+      "p50Ms": 60158.718,
+      "p95Ms": 60269.436,
+      "samples": 819,
       "status": "AVAILABLE"
     },
     "missedOpportunityObservability": {
       "interpretation": "Follow-up IEX bars were observable; this does not classify a missed trade.",
-      "observable": 968,
+      "observable": 730,
       "status": "AVAILABLE",
-      "unavailable": 278
+      "unavailable": 89
     },
     "regimes": {
       "buckets": [
         {
           "name": "MIDDAY",
-          "records": 761,
-          "rejected": 2035
+          "records": 614,
+          "rejected": 1682
         },
         {
           "name": "OPENING",
-          "records": 485,
-          "rejected": 1425
+          "records": 205,
+          "rejected": 604
         }
       ],
       "status": "AVAILABLE"
@@ -92,231 +92,325 @@
     "rejectedCandidates": {
       "byReason": [
         {
-          "count": 553,
+          "count": 354,
           "reason": "COMPRESSION_FAIL"
         },
         {
-          "count": 50,
+          "count": 37,
           "reason": "COMPRESSION_FEATURE_HISTORY_UNAVAILABLE"
         },
         {
-          "count": 829,
+          "count": 527,
           "reason": "PARTICIPATIONACCELERATION_FAIL"
         },
         {
-          "count": 50,
+          "count": 37,
           "reason": "PARTICIPATIONACCELERATION_FEATURE_HISTORY_UNAVAILABLE"
         },
         {
-          "count": 830,
+          "count": 553,
           "reason": "PRICERESILIENCE_FAIL"
         },
         {
-          "count": 50,
+          "count": 37,
           "reason": "PRICERESILIENCE_FEATURE_HISTORY_UNAVAILABLE"
         },
         {
-          "count": 1048,
+          "count": 704,
           "reason": "RESISTANCEPROXIMITY_FAIL"
         },
         {
-          "count": 50,
+          "count": 37,
           "reason": "RESISTANCEPROXIMITY_FEATURE_HISTORY_UNAVAILABLE"
         }
       ],
       "status": "AVAILABLE",
-      "total": 3460
+      "total": 2286
     },
     "sameTimeParticipation": {
-      "available": 1238,
-      "ratioP50": 0.714852,
-      "ratioP95": 2.687447,
-      "ratioSamples": 1238,
+      "available": 686,
+      "ratioP50": 0.861111,
+      "ratioP95": 2.739384,
+      "ratioSamples": 686,
       "status": "AVAILABLE",
-      "unavailable": 8
+      "unavailable": 133
     },
-    "sessionDate": "2026-12-11",
+    "sessionDate": "2026-12-14",
     "status": "AVAILABLE"
   },
   "executionModeled": false,
   "feed": "IEX",
   "feedScope": "SINGLE EXCHANGE \u2014 NOT SIP OR NBBO",
-  "latestAlerts": [],
-  "latestSessionDate": "2026-12-11",
+  "latestAlerts": [
+    {
+      "baselineGrossR": -0.550872,
+      "decisionAt": "2026-12-14T14:36:00.219519+00:00",
+      "entryReference": 369.99,
+      "evidenceQuality": "COMPLETE_IEX_BAR_SEQUENCE",
+      "initialRiskPerShare": 13.76,
+      "mfeR": 0.015988,
+      "nonfollowGrossR": -0.432413,
+      "ticker": "TSLA",
+      "trailGrossR": -0.550872
+    },
+    {
+      "baselineGrossR": -1.0,
+      "decisionAt": "2026-12-14T14:36:00.221457+00:00",
+      "entryReference": 709.84,
+      "evidenceQuality": "COMPLETE_IEX_BAR_SEQUENCE",
+      "initialRiskPerShare": 3.05,
+      "mfeR": 0.570492,
+      "nonfollowGrossR": -1.0,
+      "ticker": "SPY",
+      "trailGrossR": -1.0
+    },
+    {
+      "baselineGrossR": -1.0,
+      "decisionAt": "2026-12-14T14:39:00.169342+00:00",
+      "entryReference": 253.57,
+      "evidenceQuality": "COMPLETE_IEX_BAR_SEQUENCE",
+      "initialRiskPerShare": 2.75,
+      "mfeR": 1.054545,
+      "nonfollowGrossR": -1.0,
+      "ticker": "AMZN",
+      "trailGrossR": 0.503636
+    },
+    {
+      "baselineGrossR": -1.0,
+      "decisionAt": "2026-12-14T14:42:00.217965+00:00",
+      "entryReference": 429.03,
+      "evidenceQuality": "SPARSE_IEX_OBSERVATIONS",
+      "initialRiskPerShare": 13.435,
+      "mfeR": 0.728694,
+      "nonfollowGrossR": -1.0,
+      "ticker": "AMD",
+      "trailGrossR": -1.0
+    },
+    {
+      "baselineGrossR": -1.0,
+      "decisionAt": "2026-12-14T14:46:00.164019+00:00",
+      "entryReference": 129.085,
+      "evidenceQuality": "COMPLETE_IEX_BAR_SEQUENCE",
+      "initialRiskPerShare": 2.165,
+      "mfeR": 0.207852,
+      "nonfollowGrossR": -0.572748,
+      "ticker": "NVDA",
+      "trailGrossR": -1.0
+    },
+    {
+      "baselineGrossR": -1.0,
+      "decisionAt": "2026-12-14T14:48:00.163504+00:00",
+      "entryReference": 690.75,
+      "evidenceQuality": "SPARSE_IEX_OBSERVATIONS",
+      "initialRiskPerShare": 12.125,
+      "mfeR": 0.035464,
+      "nonfollowGrossR": -0.461856,
+      "ticker": "META",
+      "trailGrossR": -1.0
+    },
+    {
+      "baselineGrossR": -1.0,
+      "decisionAt": "2026-12-14T14:56:00.187743+00:00",
+      "entryReference": 340.01,
+      "evidenceQuality": "COMPLETE_IEX_BAR_SEQUENCE",
+      "initialRiskPerShare": 2.47,
+      "mfeR": 0.105263,
+      "nonfollowGrossR": -0.58502,
+      "ticker": "AAPL",
+      "trailGrossR": -1.0
+    }
+  ],
+  "latestSessionDate": "2026-12-14",
   "myPicks": {
     "counts": {
       "ARMED": 0,
       "EXPIRED": 0,
-      "INVALIDATED": 9,
-      "TRIGGERED": 0,
+      "INVALIDATED": 3,
+      "TRIGGERED": 7,
       "WATCH": 0
     },
     "items": [
       {
         "compressionScore": 0.0,
-        "distanceToTriggerPct": 0.546624,
+        "distanceToTriggerPct": 0.0,
         "evidenceQuality": "UNCERTIFIED_IEX_SEQUENCE",
-        "firstObservedAt": "2026-12-11T14:38:00.245570+00:00",
-        "invalidationReference": 340.31,
-        "participationScore": 0.182161,
+        "firstObservedAt": "2026-12-14T14:38:00.152530+00:00",
+        "invalidationReference": 337.54,
+        "participationScore": 0.598477,
         "reasonCodes": [
           "NEAR_OPENING_RESISTANCE",
-          "CLOSE_BELOW_OPENING_LOW"
+          "BASELINE_ORB5_UNARMED"
         ],
-        "resilienceScore": 0.319372,
+        "resilienceScore": 0.891304,
         "setupType": "ORB5_SHADOW_V2_INTEGRITY",
-        "state": "INVALIDATED",
-        "stateChangedAt": "2026-12-11T14:50:00.220931+00:00",
+        "state": "TRIGGERED",
+        "stateChangedAt": "2026-12-14T14:56:00.187743+00:00",
         "ticker": "AAPL",
-        "triggerReference": 342.1
+        "triggerReference": 340.19
       },
       {
         "compressionScore": 0.0,
         "distanceToTriggerPct": 0.0,
-        "evidenceQuality": "DEGRADED_IEX_SEQUENCE",
-        "firstObservedAt": "2026-12-11T14:40:00.357861+00:00",
+        "evidenceQuality": "UNCERTIFIED_IEX_SEQUENCE",
+        "firstObservedAt": "2026-12-14T14:38:00.147233+00:00",
         "invalidationReference": null,
         "participationScore": 0.0,
         "reasonCodes": [
           "NEAR_OPENING_RESISTANCE",
-          "NONCONTIGUOUS_IEX_BARS"
+          "BASELINE_ORB5_UNARMED"
         ],
         "resilienceScore": 0.0,
         "setupType": "ORB5_SHADOW_V2_INTEGRITY",
-        "state": "INVALIDATED",
-        "stateChangedAt": "2026-12-11T15:41:00.103968+00:00",
+        "state": "TRIGGERED",
+        "stateChangedAt": "2026-12-14T14:42:00.217965+00:00",
         "ticker": "AMD",
         "triggerReference": null
       },
       {
         "compressionScore": 0.0,
         "distanceToTriggerPct": 0.0,
-        "evidenceQuality": "DEGRADED_IEX_SEQUENCE",
-        "firstObservedAt": "2026-12-11T14:40:00.348971+00:00",
+        "evidenceQuality": "UNCERTIFIED_IEX_SEQUENCE",
+        "firstObservedAt": "2026-12-14T14:38:00.146750+00:00",
         "invalidationReference": null,
         "participationScore": 0.0,
         "reasonCodes": [
           "NEAR_OPENING_RESISTANCE",
-          "NONCONTIGUOUS_IEX_BARS"
+          "BASELINE_ORB5_UNARMED"
         ],
         "resilienceScore": 0.0,
         "setupType": "ORB5_SHADOW_V2_INTEGRITY",
-        "state": "INVALIDATED",
-        "stateChangedAt": "2026-12-11T17:06:00.168655+00:00",
+        "state": "TRIGGERED",
+        "stateChangedAt": "2026-12-14T14:39:00.169342+00:00",
         "ticker": "AMZN",
         "triggerReference": null
       },
       {
-        "compressionScore": 0.212766,
-        "distanceToTriggerPct": 0.709325,
-        "evidenceQuality": "DEGRADED_IEX_SEQUENCE",
-        "firstObservedAt": "2026-12-11T16:01:00.165695+00:00",
-        "invalidationReference": 265.99,
-        "participationScore": 0.551711,
+        "compressionScore": 0.0,
+        "distanceToTriggerPct": 1.162278,
+        "evidenceQuality": "UNCERTIFIED_IEX_SEQUENCE",
+        "firstObservedAt": "2026-12-14T15:01:00.203165+00:00",
+        "invalidationReference": 269.21,
+        "participationScore": 0.583747,
         "reasonCodes": [
           "NEAR_OPENING_RESISTANCE",
-          "NONCONTIGUOUS_IEX_BARS"
+          "CLOSE_BELOW_OPENING_LOW"
         ],
-        "resilienceScore": 1.0,
+        "resilienceScore": 0.039683,
         "setupType": "ORB5_SHADOW_V2_INTEGRITY",
         "state": "INVALIDATED",
-        "stateChangedAt": "2026-12-11T17:06:00.160519+00:00",
+        "stateChangedAt": "2026-12-14T16:57:00.135594+00:00",
         "ticker": "GOOGL",
-        "triggerReference": 269.27
+        "triggerReference": 272.31
       },
       {
         "compressionScore": 0.0,
         "distanceToTriggerPct": 0.0,
-        "evidenceQuality": "DEGRADED_IEX_SEQUENCE",
-        "firstObservedAt": "2026-12-11T14:38:00.246116+00:00",
+        "evidenceQuality": "UNCERTIFIED_IEX_SEQUENCE",
+        "firstObservedAt": "2026-12-14T14:38:00.161536+00:00",
         "invalidationReference": null,
         "participationScore": 0.0,
         "reasonCodes": [
           "NEAR_OPENING_RESISTANCE",
-          "NONCONTIGUOUS_IEX_BARS"
+          "CLOSE_BELOW_OPENING_LOW"
         ],
         "resilienceScore": 0.0,
         "setupType": "ORB5_SHADOW_V2_INTEGRITY",
         "state": "INVALIDATED",
-        "stateChangedAt": "2026-12-11T14:47:00.167842+00:00",
+        "stateChangedAt": "2026-12-14T14:39:00.172606+00:00",
         "ticker": "JPM",
         "triggerReference": null
       },
       {
-        "compressionScore": 0.27479,
-        "distanceToTriggerPct": 0.711681,
-        "evidenceQuality": "DEGRADED_IEX_SEQUENCE",
-        "firstObservedAt": "2026-12-11T14:54:00.165416+00:00",
-        "invalidationReference": 666.69,
-        "participationScore": 0.433648,
-        "reasonCodes": [
-          "NEAR_OPENING_RESISTANCE",
-          "NONCONTIGUOUS_IEX_BARS"
-        ],
-        "resilienceScore": 0.900348,
-        "setupType": "ORB5_SHADOW_V2_INTEGRITY",
-        "state": "INVALIDATED",
-        "stateChangedAt": "2026-12-11T17:06:00.172293+00:00",
-        "ticker": "META",
-        "triggerReference": 677.27
-      },
-      {
         "compressionScore": 0.0,
         "distanceToTriggerPct": 0.0,
-        "evidenceQuality": "DEGRADED_IEX_SEQUENCE",
-        "firstObservedAt": "2026-12-11T14:38:00.249785+00:00",
-        "invalidationReference": null,
-        "participationScore": 0.0,
+        "evidenceQuality": "UNCERTIFIED_IEX_SEQUENCE",
+        "firstObservedAt": "2026-12-14T14:38:00.152209+00:00",
+        "invalidationReference": 678.625,
+        "participationScore": 0.797088,
         "reasonCodes": [
           "NEAR_OPENING_RESISTANCE",
-          "NONCONTIGUOUS_IEX_BARS"
+          "BASELINE_ORB5_UNARMED"
+        ],
+        "resilienceScore": 0.638462,
+        "setupType": "ORB5_SHADOW_V2_INTEGRITY",
+        "state": "TRIGGERED",
+        "stateChangedAt": "2026-12-14T14:48:00.163504+00:00",
+        "ticker": "META",
+        "triggerReference": 689.52
+      },
+      {
+        "compressionScore": 0.228643,
+        "distanceToTriggerPct": 0.882677,
+        "evidenceQuality": "UNCERTIFIED_IEX_SEQUENCE",
+        "firstObservedAt": "2026-12-14T14:38:00.153734+00:00",
+        "invalidationReference": 437.355,
+        "participationScore": 0.780207,
+        "reasonCodes": [
+          "NEAR_OPENING_RESISTANCE",
+          "CLOSE_BELOW_OPENING_LOW"
         ],
         "resilienceScore": 0.0,
         "setupType": "ORB5_SHADOW_V2_INTEGRITY",
         "state": "INVALIDATED",
-        "stateChangedAt": "2026-12-11T17:06:00.163222+00:00",
+        "stateChangedAt": "2026-12-14T15:32:00.158511+00:00",
         "ticker": "MSFT",
+        "triggerReference": 440.705
+      },
+      {
+        "compressionScore": 0.0,
+        "distanceToTriggerPct": 0.0,
+        "evidenceQuality": "UNCERTIFIED_IEX_SEQUENCE",
+        "firstObservedAt": "2026-12-14T14:38:00.156975+00:00",
+        "invalidationReference": 126.92,
+        "participationScore": 1.0,
+        "reasonCodes": [
+          "NEAR_OPENING_RESISTANCE",
+          "BASELINE_ORB5_UNARMED"
+        ],
+        "resilienceScore": 0.902542,
+        "setupType": "ORB5_SHADOW_V2_INTEGRITY",
+        "state": "TRIGGERED",
+        "stateChangedAt": "2026-12-14T14:46:00.164019+00:00",
+        "ticker": "NVDA",
+        "triggerReference": 129.33
+      },
+      {
+        "compressionScore": 0.0,
+        "distanceToTriggerPct": 0.0,
+        "evidenceQuality": "UNCERTIFIED_IEX_SEQUENCE",
+        "firstObservedAt": "2026-12-14T14:36:00.221457+00:00",
+        "invalidationReference": null,
+        "participationScore": 0.0,
+        "reasonCodes": [
+          "BASELINE_ORB5_UNARMED"
+        ],
+        "resilienceScore": 0.0,
+        "setupType": "ORB5_SHADOW_V2_INTEGRITY",
+        "state": "TRIGGERED",
+        "stateChangedAt": "2026-12-14T14:36:00.221457+00:00",
+        "ticker": "SPY",
         "triggerReference": null
       },
       {
         "compressionScore": 0.0,
-        "distanceToTriggerPct": 1.471053,
+        "distanceToTriggerPct": 0.0,
         "evidenceQuality": "UNCERTIFIED_IEX_SEQUENCE",
-        "firstObservedAt": "2026-12-11T14:53:00.127744+00:00",
-        "invalidationReference": 125.0,
-        "participationScore": 0.581922,
+        "firstObservedAt": "2026-12-14T14:36:00.219519+00:00",
+        "invalidationReference": null,
+        "participationScore": 0.0,
         "reasonCodes": [
-          "NEAR_OPENING_RESISTANCE",
-          "CLOSE_BELOW_OPENING_LOW"
+          "BASELINE_ORB5_UNARMED"
         ],
-        "resilienceScore": 0.078603,
+        "resilienceScore": 0.0,
         "setupType": "ORB5_SHADOW_V2_INTEGRITY",
-        "state": "INVALIDATED",
-        "stateChangedAt": "2026-12-11T14:59:00.138182+00:00",
-        "ticker": "NVDA",
-        "triggerReference": 126.44
-      },
-      {
-        "compressionScore": 0.0,
-        "distanceToTriggerPct": 0.486416,
-        "evidenceQuality": "UNCERTIFIED_IEX_SEQUENCE",
-        "firstObservedAt": "2026-12-11T14:38:00.249453+00:00",
-        "invalidationReference": 702.9,
-        "participationScore": 0.587154,
-        "reasonCodes": [
-          "NEAR_OPENING_RESISTANCE",
-          "CLOSE_BELOW_OPENING_LOW"
-        ],
-        "resilienceScore": 0.111801,
-        "setupType": "ORB5_SHADOW_V2_INTEGRITY",
-        "state": "INVALIDATED",
-        "stateChangedAt": "2026-12-11T14:46:00.145821+00:00",
-        "ticker": "SPY",
-        "triggerReference": 706.185
+        "state": "TRIGGERED",
+        "stateChangedAt": "2026-12-14T14:36:00.219519+00:00",
+        "ticker": "TSLA",
+        "triggerReference": null
       }
     ],
     "lifecycleVersion": "ORB5_SHADOW_V2_INTEGRITY",
-    "sessionDate": "2026-12-11",
+    "sessionDate": "2026-12-14",
     "shadowOnly": true,
     "status": "AVAILABLE"
   },
@@ -324,41 +418,41 @@
   "policies": [
     {
       "gate": "Not promoted",
-      "grossMeanR": 0.140966,
+      "grossMeanR": 0.06897,
       "id": "baseline_2r_eod",
       "name": "2R + session close",
-      "netMeanR10Bps": -0.353264,
-      "outcomes": 68,
-      "positiveRate": 55.88,
+      "netMeanR10Bps": -0.40639,
+      "outcomes": 73,
+      "positiveRate": 52.05,
       "role": "Frozen baseline"
     },
     {
       "gate": "Not promoted",
-      "grossMeanR": 0.177214,
+      "grossMeanR": 0.123333,
       "id": "trail_1r_half_r",
       "name": "Causal 1R trail",
-      "netMeanR10Bps": -0.317052,
-      "outcomes": 68,
-      "positiveRate": 58.82,
+      "netMeanR10Bps": -0.352082,
+      "outcomes": 73,
+      "positiveRate": 56.16,
       "role": "Challenger"
     },
     {
       "gate": "Not promoted",
-      "grossMeanR": 0.033623,
+      "grossMeanR": -0.017861,
       "id": "nonfollow_30m",
       "name": "30-minute non-follow",
-      "netMeanR10Bps": -0.4605,
-      "outcomes": 68,
-      "positiveRate": 38.24,
+      "netMeanR10Bps": -0.493135,
+      "outcomes": 73,
+      "positiveRate": 35.62,
       "role": "Challenger"
     }
   ],
   "promotionStatus": "INSUFFICIENT_EVIDENCE",
   "schema": "dayjumper_public_iex_v3",
-  "sessions": 66,
+  "sessions": 67,
   "status": "PROVISIONAL IEX RESEARCH \u2014 INTERRUPTED CAPTURE GAP",
   "targetAlerts": 100,
   "targetSessions": 20,
   "universe": "Fixed configured list",
-  "updatedAt": "2026-12-11T22:30:38.376773+00:00"
+  "updatedAt": "2026-12-14T22:39:02.620849+00:00"
 }
