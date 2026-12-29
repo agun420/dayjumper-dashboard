@@ -32,6 +32,11 @@
       "value": "Excluded from outcomes and sample counts; paper-only coverage gap"
     },
     {
+      "label": "Interrupted capture 2026-12-29",
+      "state": "pending",
+      "value": "Excluded from outcomes and sample counts; paper-only coverage gap"
+    },
+    {
       "label": "Integrity decisions (symbol observations)",
       "state": "pending",
       "value": "PASS 0 / BLOCK 1486 / UNKNOWN 2232"
